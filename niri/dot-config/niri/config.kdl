@@ -17,6 +17,7 @@ input {
 
 output "Philips Consumer Electronics Company 24B2U4301 UK02626045802" {
     scale 0.9
+    focus-at-startup
 }
 
 output "Chimei Innolux Corporation 0x1521 Unknown" {
